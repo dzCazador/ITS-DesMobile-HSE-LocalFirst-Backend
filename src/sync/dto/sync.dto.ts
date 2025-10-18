@@ -2,7 +2,7 @@
 
 import { IsArray, IsDateString, IsNotEmpty, IsObject, IsString, ValidateNested } from 'class-validator';
 import { Type } from 'class-transformer';
-import { SyncOperation } from './sync.interface';
+import { SyncOperation } from '../interface/sync.interface';
 
 // DTO para la solicitud PULL (GET /sync/pull)
 export class PullQueryDto {

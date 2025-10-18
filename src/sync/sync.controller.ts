@@ -2,8 +2,8 @@
 
 import { Controller, Post, Get, Body, Query, HttpCode, HttpStatus } from '@nestjs/common';
 import { SyncService } from './sync.service';
-import { ApplyBatchDto, PullQueryDto } from './sync.dto';
-import { SyncDelta } from './sync.interface';
+import { ApplyBatchDto, PullQueryDto } from './dto/sync.dto';
+import { SyncDelta } from './interface/sync.interface';
 
 // El prefijo 'sync' mapea a /sync/apply y /sync/pull [cite: 168, 170]
 @Controller('sync')
